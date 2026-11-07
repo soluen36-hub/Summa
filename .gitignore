@@ -1,0 +1,16 @@
+# ambiente criado pelos instaladores
+.venv/
+
+# criados pelo Summa ao rodar
+Summa.lnk
+erro_log.txt*
+erro_fatal.txt
+
+__pycache__/
+*.pyc
+
+# gerados pelo build_exe.bat e build_appimage.sh
+build/
+dist/
+*.spec
+*.AppImage

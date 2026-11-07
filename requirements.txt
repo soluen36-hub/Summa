@@ -1,0 +1,21 @@
+# Dependencias do Summa. Instaladas na .venv pelos instaladores (instalador_windows.bat / instalador_linux_mac.sh).
+# Manual: python -m venv .venv  e depois  pip install -r requirements.txt
+
+# Interface
+PySide6
+
+# Leitura de PDF e de livros
+PyMuPDF
+EbookLib
+striprtf
+markdown
+
+# Quadrinhos (CBR)
+unrar2-cffi
+
+# Imagens
+Pillow
+
+# Documentos do Office
+python-docx
+python-pptx
