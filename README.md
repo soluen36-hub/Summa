@@ -80,7 +80,7 @@ Alguns formatos dependem de ferramentas externas instaladas no computador (por e
    ```bash
    ./instalador_linux_mac.sh
    ```
-<img width="1599" height="899" alt="Captura de tela 2026-11-08 000602" src="https://github.com/user-attachments/assets/ff8867ee-eeb9-4ab9-8cc1-f372cbcd5de8" />
+<img width="1599" height="899" alt="Captura de tela 2026-11-09 180149" src="https://github.com/user-attachments/assets/bc7464c5-df69-42a7-8394-686723757709" />
 
 4. O instalador cria a `.venv`, instala as dependências, cria o atalho `.desktop` na Área de Trabalho e no menu de aplicativos e abre o Summa. O terminal pode ser fechado depois.
 
