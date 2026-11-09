@@ -64,6 +64,8 @@ Alguns formatos dependem de ferramentas externas instaladas no computador (por e
 3. Na primeira vez ele localiza ou instala o Python 3.14, cria a pasta `.venv`, instala as dependências e abre o Summa. O `Summa.lnk` (atalho com o ícone) é criado na pasta e na Área de Trabalho.
 4. Nas próximas vezes, abra pelo atalho **Summa** ou rode o instalador de novo.
 
+<img width="1599" height="899" alt="Captura de tela 2026-11-09 174646" src="https://github.com/user-attachments/assets/b30b3714-423c-4f0c-9619-3c57ca1c60bc" />
+
 ### Linux
 
 1. Baixe e extraia a pasta do projeto.
@@ -78,6 +80,7 @@ Alguns formatos dependem de ferramentas externas instaladas no computador (por e
    ```bash
    ./instalador_linux_mac.sh
    ```
+<img width="1599" height="899" alt="Captura de tela 2026-11-08 000602" src="https://github.com/user-attachments/assets/ff8867ee-eeb9-4ab9-8cc1-f372cbcd5de8" />
 
 4. O instalador cria a `.venv`, instala as dependências, cria o atalho `.desktop` na Área de Trabalho e no menu de aplicativos e abre o Summa. O terminal pode ser fechado depois.
 
