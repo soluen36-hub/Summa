@@ -120,6 +120,7 @@ Este ecossistema foi construído de forma independente com o suporte estratégic
 - **Automação de Ambientes:** Escrita e refinamento dos scripts automatizados `.sh` (Linux/macOS) e `.bat` (Windows).
 - **Resolução de Problemas:** Diagnóstico rápido de bugs de bibliotecas de baixo nível (como erros de compilação e permissões de ícones do sistema de arquivos).
 - **Documentação:** Auxílio na formatação e polimento técnico dos arquivos de governança do projeto.
+  Co-Authored-By: Claude <noreply@anthropic.com>
 
 
 ## Histórico de versões
