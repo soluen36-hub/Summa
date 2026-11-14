@@ -115,7 +115,7 @@ Depois de rodar o instalador uma vez (ele cria a `.venv`):
 
 ## 🤖 Engenharia e Co-Autoria por IA
 
-Este ecossistema foi construído de forma independente com o suporte estratégico do **Anthropic Claude (AI Co-Pilot)**. A inteligência artificial atuou ativamente como parceira de desenvolvimento em:
+Este ecossistema foi construído de forma independente com o suporte estratégico do **Anthropic Claude (AI Co-Pilot)** modelo usando Sonnet 5.5 e Esforço médio e modo de permissão Manual. A inteligência artificial atuou ativamente como parceira de desenvolvimento em:
 - **Arquitetura de Software:** Estruturação de classes e organização multiplataforma do PySide6.
 - **Automação de Ambientes:** Escrita e refinamento dos scripts automatizados `.sh` (Linux/macOS) e `.bat` (Windows).
 - **Resolução de Problemas:** Diagnóstico rápido de bugs de bibliotecas de baixo nível (como erros de compilação e permissões de ícones do sistema de arquivos).
