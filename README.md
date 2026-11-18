@@ -129,4 +129,4 @@ Veja o [CHANGELOG.md](CHANGELOG.md).
 
 Distribuído sob a **Licença MIT**. Consulte o arquivo [LICENSE](LICENSE).
 
-Copyright (c) 2026 Summa contributors
+Copyright (c) 2026 soluen36-hub contributors
