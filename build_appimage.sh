@@ -17,6 +17,7 @@
 #  libxcb-cursor0 (Ubuntu/Debian) no computador onde for gerar.
 # =============================================================================
 set -eu
+umask 022   # arquivos criados aqui nascem legiveis por todos (o AppImage roda com outros usuarios)
 cd "$(dirname "$0")"
 
 say()  { printf '[Summa] %s\n' "$*"; }
@@ -82,6 +83,12 @@ mkdir -p "$APPDIR/usr/share/icons/hicolor/512x512/apps" "$APPDIR/usr/share/appli
 cp "$ICON_SRC" "$APPDIR/usr/share/icons/hicolor/512x512/apps/summa.png"
 cp "$APPDIR/summa.desktop" "$APPDIR/usr/share/applications/summa.desktop"
 ln -sf summa.png "$APPDIR/.DirIcon"
+
+# permissoes: o appimagetool recusa AppDir com arquivos que outros usuarios nao conseguem ler
+# (ex.: icone com modo 0600 vindo de um zip ou de uma pasta de Downloads)
+chmod -R a+rX "$APPDIR"
+chmod +x "$APPDIR/AppRun"
+[ -x "$APPDIR/usr/bin/Summa" ] || chmod +x "$APPDIR/usr/bin/Summa"
 
 # 3) appimagetool (usa o do PATH/APPIMAGETOOL ou baixa o oficial)
 if [ -z "$TOOL" ]; then

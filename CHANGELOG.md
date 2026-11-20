@@ -9,6 +9,8 @@ Formato: uma seção por versão, da mais nova para a mais antiga (`MAJOR.MINOR.
 - `instalador_linux_mac.sh`: se houver um `Summa*.AppImage` (na pasta ou em `dist/`), dá `chmod +x`, cria o atalho `.desktop`
   na Área de Trabalho e no menu de aplicativos (marcado como confiável no GNOME) e abre o Summa, sem precisar de Python.
   Sem AppImage, faz a `.venv` como antes e também cria o atalho `.desktop`.
+- `build_appimage.sh` ajusta as permissões do AppDir (`chmod -R a+rX`, `chmod +x AppRun`, `umask 022`) antes do appimagetool, que
+  recusa arquivos com modo 0600.
 - Novo `assets/Summa logo.png` (512 px), a logo oficial. Código do Summa inalterado. No AppImage o `erro_log.txt` vai
   para `~/.local/state/leitor/` (a pasta do AppImage é somente leitura).
 

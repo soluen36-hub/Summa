@@ -43,7 +43,7 @@ make_shortcuts() {
     local exec_cmd="$1" icon_dir="$HOME/.local/share/icons/hicolor/512x512/apps"
     local apps_dir="$HOME/.local/share/applications" icon="summa"
     mkdir -p "$apps_dir" "$icon_dir"
-    if [ -f "$ICON_SRC" ]; then cp -f "$ICON_SRC" "$icon_dir/summa.png"; else icon="text-x-generic"; fi
+    if [ -f "$ICON_SRC" ]; then cp -f "$ICON_SRC" "$icon_dir/summa.png"; chmod 644 "$icon_dir/summa.png"; else icon="text-x-generic"; fi
     local entry
     entry="[Desktop Entry]
 Type=Application
