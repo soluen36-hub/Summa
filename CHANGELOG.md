@@ -37,6 +37,10 @@ Formato: uma seção por versão, da mais nova para a mais antiga (`MAJOR.MINOR.
 - **Virada de página em 3D** nos quadrinhos (CBZ/CBR) e nos PDFs abertos como imagens: ao avançar ou voltar uma página, ela
   vira em perspectiva presa pela lombada (borda esquerda), escurece ao se levantar e lança sombra na página de baixo.
   Dura 0,4 s. Voltar faz o movimento ao contrário.
+
+<img width="1080" height="480" alt="virada de pagina 3d leitor" src="https://github.com/user-attachments/assets/08197ad3-71af-4662-9dc0-f2df42ca4713" />
+
+  
 - **Opção para desativar:** Configurações > Geral > "Virada de página em 3D" (vem ligada). Também fica desligada
   enquanto "Reduzir movimento" estiver ligado, sem mudar a opção.
 - Só anima a troca para a página vizinha: saltos ("Ir para a página"), abrir um livro, tecla segurada e cliques muito
@@ -62,6 +66,9 @@ Formato: uma seção por versão, da mais nova para a mais antiga (`MAJOR.MINOR.
   de atalho em cache: se o antigo continuar aparecendo, apague o `Summa.lnk` da pasta e da Área de Trabalho e abra o
   Summa de novo para refazê-los.
 
+  <img width="1600" height="900" alt="Captura de Tela (240)" src="https://github.com/user-attachments/assets/613e2121-b739-4fa1-9170-1159652ab02a" />
+
+
 ## 0.19.2 — Ícone do Summa na janela e atalho na Área de Trabalho
 - **Ícone na janela e na barra de tarefas:** `assets/summa.ico` vira o ícone da barra de título e o do botão do
   programa na barra de tarefas enquanto ele está aberto (`paths.find_icon`). Sem o arquivo, fica o ícone padrão.
@@ -81,9 +88,15 @@ Formato: uma seção por versão, da mais nova para a mais antiga (`MAJOR.MINOR.
 - **Coleções como prateleira** (Configurações > Geral > Biblioteca): cada volume vira um livro em pé, com lombada
   colorida (a cor vem da capa) e o título na vertical. Passe o mouse e o livro é puxado, gira em perspectiva e mostra a
   capa; os vizinhos abrem espaço. Clicar no livro abre o volume; clicar no resto da prateleira abre a coleção.
+
+<img width="900" height="260" alt="shelf_dark" src="https://github.com/user-attachments/assets/2e58df98-a090-41ad-bf1e-8ccda368d664" />
+
 - **Biblioteca em galeria 3D:** os livros soltos viram um "coverflow" numa estante escura, com reflexo no chão, sombra e
   penumbra nas capas laterais. Arraste com o mouse (com inércia), use a roda ou as setas; Enter ou clique na capa do centro
   abre o livro; botão direito abre o menu do livro.
+
+<img width="1100" height="600" alt="gallery_dark" src="https://github.com/user-attachments/assets/6620b53b-50b0-47a3-bfa1-daca5780e119" />
+
 - **Reduzir movimento:** troca todas as animações por mudanças instantâneas.
 - Tudo é desenhado com QPainter e perspectiva calculada em módulos puros (`projection.py`, `gallery.py`, `shelf.py`),
   sem Qt3D nem OpenGL: funciona igual no Windows, Linux e Mac. O código só é carregado quando o modo é ligado, só há
@@ -174,6 +187,9 @@ Formato: uma seção por versão, da mais nova para a mais antiga (`MAJOR.MINOR.
 - A mesma arte vira o ícone das janelas. Sem `splash.png` (ou com erro), o programa abre normal, sem splash.
 - Se algo falhar durante a abertura, o splash é fechado antes do aviso de erro. Lógica em `leitor/splashlogic.py`.
 
+  <img width="1600" height="900" alt="Captura de Tela (234)" src="https://github.com/user-attachments/assets/f20d21ba-5a3f-4ea6-b51b-6ef81e0c6187" />
+
+
 ## 0.13.0 — Coleções
 - Novo link **⊞ Criar coleção** na tela inicial, ao lado de Configurações. Escolha um nome e marque os livros:
   serve para juntar os volumes de uma saga ou de um arco.
@@ -188,6 +204,9 @@ Formato: uma seção por versão, da mais nova para a mais antiga (`MAJOR.MINOR.
 
 ## 0.12.1 — Barra lateral mais limpa
 - Saíram da barra lateral o botão ⚙ e o botão "Abrir arquivo…". Abrir: Ctrl+O ou o link da tela inicial; configurações: Ctrl+, ou o link da tela inicial.
+
+  <img width="1600" height="900" alt="Captura de Tela (95)" src="https://github.com/user-attachments/assets/1b4ae505-cce5-4bdb-a419-af6cc75fa03c" />
+
 
 ## 0.12.0 — Quatro temas e símbolos de texto
 - **Temas:** Claro (cinza), Escuro, Sépia e Verde clássico. As paletas ficam em `leitor/palettes.py` (um dicionário
@@ -266,4 +285,11 @@ Valem para quadrinhos (CBZ/CBR) e PDFs abertos como páginas.
 - Testes automatizados dos loaders e das capas (`python -m unittest discover -s tests -t .`).
 
 ## 0.7
+O início do Summa
 - Tela "Minha Biblioteca" com capas geradas em segundo plano.
+
+  <img width="1456" height="819" alt="captura 1" src="https://github.com/user-attachments/assets/2dcd7e51-43f9-420f-adf2-facd8196da5b" />
+
+  <img width="1456" height="819" alt="captura 2" src="https://github.com/user-attachments/assets/1a85230e-3df6-4287-a2d6-858c6c7fdb60" />
+
+
