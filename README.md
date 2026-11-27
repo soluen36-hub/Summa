@@ -1,6 +1,5 @@
 <img width="512" height="512" alt="Summa logo" src="https://github.com/user-attachments/assets/4a9eddd8-161b-49ee-889f-65ddda375998" />
 
-
 # Summa
 
 **Leitor portátil de HQs e mangás em PySide6.**
