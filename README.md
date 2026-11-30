@@ -80,6 +80,14 @@ Este ecossistema foi construído de forma independente com o suporte estratégic
 - **Resolução de Problemas:** Diagnóstico rápido de bugs de bibliotecas de baixo nível (como erros de compilação e permissões de ícones do sistema de arquivos).
 - **Documentação:** Auxílio na formatação e polimento técnico dos arquivos de governança do projeto.
 
+  ## ☕ Apoie o Projeto
+Este projeto é gratuito e de código aberto (licença MIT). Se ele te ajudou ou você quiser apoiar o desenvolvimento das próximas atualizações, qualquer contribuição via **Pix** é muito bem-vinda:
+
+**Chave Pix (Aleatória - PicPay):**
+```
+b74f0a0e-e401-41e8-a38d-0d8cad690b1b
+```
+
 ## Histórico de versões
 
 Veja o [CHANGELOG.md](CHANGELOG.md).
